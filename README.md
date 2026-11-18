@@ -5,7 +5,7 @@ A question-and-answer block for Editor.js.
 ## Install
 
 ```
-npm i github:Speedfreakhorror-Official/editorjs-faq
+npm i github:speedfreakhorror/editorjs-faq
 ```
 
 Import the tool and its stylesheet:
