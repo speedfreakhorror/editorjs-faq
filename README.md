@@ -2,6 +2,8 @@
 
 A question-and-answer block for Editor.js.
 
+![editorjs-faq in Editor.js](screenshot.png)
+
 ## Install
 
 ```
